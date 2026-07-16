@@ -1,0 +1,21 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+    body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Membuat card ke tengah secara Horizontal (Kanan-Kiri) */
+    align-items: center;     /* Membuat card ke tengah secara Vertikal (Atas-Bawah) */
+    min-height: 100vh;       /* Memaksa tinggi body semeter dengan tinggi layar monitor */
+    background-color: #f5f5f5; /* Opsional: warna background luar card biar kelihatan kontras */
+}
+}
+
+.card{
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    max-width: 300px; /* Mengatur lebar maksimal card */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
